@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UV-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Css style -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- navbar Register -->
+    <header class="bg-primary position-fixed w-100 top-0 z-3">
+        <div class="container ">
+            <div class="header-content d-flex justify-content-between align-items-center ">
+                    <a href="index.html" class="brand d-block">
+                        <img src="images/14603825_5484736.jpg" alt="Logo" id="logo-image" >
+                    </a>
+                <nav>
+                    <ul id="links" class="mt-3">
+                        <li><a class="text-center" href="login.html">Sign In</a></li>
+                        <li><a class="text-center border-bottom border-1 border-light" href="register.html">Sign up</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- navbar Register -->
+    <!-- form Register -->    
+    <section class="section-form w-100 vh-100 d-flex justify-content-center align-items-center">
+        <div class="container ">
+            <div class="row">
+                <div class="form position-relative bg-primary m-auto py-3 rounded-3 col-md-8 col-10 ">
+                  <div class="welcomeUser position-absolute top-0 start-0 w-100 h-100 bg-success-subtle text-success  justify-content-center align-items-center fs-1 ">Registration successful</div>  
+                  <h2 class=" text-light text-center fs-1 ">Register User</h2>
+                    <form>
+                        <input class="form-control my-2" type="text" placeholder="Enter User Name" id="userName">
+                        <div class="errorRegister  errorName  bg-dark text-light p-2 rounded rounded-3">Name required</div>
+                        <input class="form-control my-2" type="email" placeholder="Enter User Email" id="email">
+                        <div class="errorRegister  errorEmail  bg-dark text-light p-2 rounded rounded-3">Email required example: 👉user@example.com</div>
+                        <input class="form-control my-2" type="password" placeholder="Enter User password" id="password">
+                        <div class="errorRegister  errorPassword  bg-dark text-light p-2 rounded rounded-3">Password must contain at least 8 characters, Example: 👉Aa12345@</div>
+                        <!-- <input type="submit" value="Sign up" id="signUP"> -->
+                        <button class="btn btn-light w-100 mt-2" type="submit" value="Sign up" id="signUP">sign up</button>
+                        <p class="text-center pt-3">Have Already Account? <a href="login.html" class="text-light px-2"> Login</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- form Register -->
+    <header class="bg-primary text-white " >
+      <div class="container">
+        <div class="header-content d-flex justify-content-between">
+          <a href="index.html" class="brand d-inline">
+            <img src="images/14603825_5484736.jpg" alt="Logo" id="logo-image" width="100px" height="70px"/>
+          </a>
+
+          <nav class="d-flex justify-content-between align-items-center">
+            <ul id="links" class="mt-3">
+              <li><a href="login.html">Sign In</a></li>
+              <li><a href="register.html">Sign up</a></li>
+            </ul>
+
+            <h3 id="user"></h3>
+            <ul id="userInfo"class="justify-content-between align-items-center">
+              <li class="shoppingCart text-decoration-none">
+                <i class="fas fa-shopping-cart mr-4 text-white"></i>
+                <span class="badge"></span>
+                <div class="cartsProudect bg-primary py-1 rounded text-center">
+                  <div class="buyProudect rounded px-4">
+
+                  </div>
+                  <div class="total d-flex justify-content-around border-top mb-1 pt-2 mx-2">
+                    <h5 class="totalTitle mr-3">Total</h5>
+                    <div class="totalPrice mr-2 text-primary bg-light px-3"style="height: 30%"></div>
+                  </div>
+                  <a class="ViewPro btn bg-light text-primary mb-1"href="cartProudcts.html">View all Proudcts</a>
+                </div>
+              </li>
+              <li>
+                <a href="index.html" id="logOut" onclick="logOut()"> Log Out</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript -->
+    <script src="js/register.js"></script>
+</body>
+</html>

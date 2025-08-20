@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UV-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>proudects Page</title>
+    <!-- icon font awesome- -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Css style -->
+    <link rel="stylesheet" href="css/style.css">
+
+  </head>
+
+  <body>
+    <!-- navbar -->
+    <header class="bg-primary position-fixed w-100 top-0 z-3">
+      <div class="container">
+        <div class="header-content  d-flex justify-content-between align-items-center">
+          <a href="index.html" class="brand bg-danger ">
+            <img src="images/logo3.png"alt="Logo"id="logo-image" width="80px" height="70px"/>
+          </a>
+          <a class="text-light btn bg-info" href="index.html" >
+            <i class="fa-solid fa-arrow-left"></i> Go back
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- navbar -->
+    
+    <!-- cart products 👇 -->
+    <section class="fav pt-4 ">
+      <div class="container">
+        <h2 class="text-center mt-5 productDetails">Product Details</h2>
+        <div class="products pt-3 row">
+          
+        </div>
+      </div>
+      
+      <h5 class="text-center mr-3">total Price: <samp class="totalPrice fs-5 fw-bold text-danger"> </samp> EGP</h5>
+    </section>
+    <!-- cart products 👆 -->
+
+    <!-- Favorites 👇 -->
+    <div class="fav bg-danger-subtle min-vh-100 py-5">
+      
+      <h2 class="fav-header-title m-auto text-primary">Favorites <span id="fav-count"></span></h2>
+      
+      <div id="carouselExampleInterval" class="carousel slide " data-bs-ride="carousel" >
+        <div class="carousel-inner px-2 m-auto">
+
+        </div>
+      </div>
+      
+      <!-- button Next & Previous 👇 -->
+      <div class="p-2 mt-3 d-flex justify-content-between px-5 ">
+        <button class="carousel-control-prev border border-light border-3 pe-2 rounded rounded-start-5 bg-black w-auto d-flex align-items-center position-static" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="">Previous</span>
+        </button>
+        <button class="carousel-control-next border border-light border-3 ps-3 rounded rounded-end-5 bg-black w-auto d-flex align-items-center position-static" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+          <span class="">Next</span>
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+      <!-- button Next & Previous 👆 -->
+      
+      <!-- favorites heart 👇❤ -->
+      <div class="container-fluid">
+        <div class="row a3rd  m-auto w-100 ">
+
+        </div>
+      </div>
+      <!-- favorites heart 👆❤ -->
+
+    </div>
+    <!-- Favorites 👆 -->
+     
+    <!-- Bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript -->
+    <script src="js/cartProudcts.js"></script>
+    <script src="js/user.js"></script>
+    
+    </body>
+</html>
+

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UV-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Css style -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body >
+    <!-- navbar login -->
+    <header class="bg-primary position-fixed w-100 top-0 z-3">
+        <div class="container ">
+            <div class="header-content d-flex justify-content-between align-items-center ">
+                    <a href="index.html" class="brand d-block">
+                        <img src="images/14603825_5484736.jpg" alt="Logo" id="logo-image" >
+                    </a>
+                <nav>
+                    <ul id="links" class="mt-3">
+                        <li><a class="text-center border-bottom border-1 border-light" href="login.html">Sign In</a></li>
+                        <li><a class="text-center" href="register.html">Sign up</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- navbar login -->
+
+    <!-- form login -->
+    <section class="section-form w-100 vh-100 d-flex justify-content-center align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="form position-relative bg-primary m-auto py-3 rounded-3 col-md-8 col-10 ">
+                    <div class="hiUser position-absolute top-0 start-0 w-100 h-100 bg-success-subtle text-success  justify-content-center align-items-center fs-1 "> </div>  
+                    <h2 class="text-light text-center fs-1 ">Login User</h2>
+                    <form>
+                        <input class="form-control my-2" type="text" placeholder="Enter User Name" id="userName">
+                        <div class="errorLogin  errorNameLogin  bg-dark text-light p-2 rounded rounded-3">Check name does not match</div>
+                        <input class="form-control my-2" type="password" placeholder="Enter User password" id="password">
+                        <div class="errorLogin  errorPasswordLogin  bg-dark text-light p-2 rounded rounded-3">Check the password does not match</div>
+                        <button class="btn btn-light w-100" type="submit" value="Sign In" id="signIn">sign up</button>
+                        <p class="text-center pt-3">Sign up Now? <a href="register.html" class="text-light px-2"> Register</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- form login -->
+
+    <!-- Bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript -->
+    <script src="js/login.js"></script>
+</body>
+</html>
